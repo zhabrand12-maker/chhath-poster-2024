@@ -1,0 +1,118 @@
+/* --- Stylish and Modern Poster Design --- */
+
+body {
+    /* Dark, elegant background for a high-contrast, modern look */
+    background-color: #121212; 
+    font-family: 'Poppins', sans-serif; /* Stylish Google Font */
+    color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.poster-container {
+    width: 100%;
+    max-width: 450px; /* Slimmer for a modern vertical look */
+    padding: 20px 0;
+    border-radius: 20px;
+    background-color: #1e1e1e; /* Internal dark background */
+    
+    /* Main Chhath Festival Accent Color (Deep Saffron/Orange) */
+    border: 5px solid #ff7f50; 
+    box-shadow: 0 0 50px rgba(255, 127, 80, 0.7); /* Strong glow effect */
+    text-align: center;
+    overflow: hidden; /* To keep elements inside */
+}
+
+/* --- Visual Elements (Emojis) --- */
+.visual-element {
+    padding: 10px 0;
+    background-color: #333333;
+    width: 100%;
+}
+
+.emoji-icon {
+    font-size: 2em;
+    margin: 0 10px;
+    display: inline-block;
+    /* Optional: Small animation for light elements */
+    animation: pulse 1.5s infinite alternate;
+}
+
+/* Specific glow for light emojis */
+.top-light .emoji-icon {
+    text-shadow: 0 0 15px #ffeb3b, 0 0 8px #ff9800; /* Yellow/Orange Glow */
+}
+/* Specific color for natural emojis */
+.bottom-tree .emoji-icon {
+    filter: brightness(1.2); /* Make them pop against dark BG */
+}
+
+/* --- Content Styling --- */
+.content-box {
+    padding: 30px;
+}
+
+.main-title {
+    font-size: 2.2em;
+    font-weight: 800;
+    color: #ffc107; /* Gold/Bright Yellow */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.greeting {
+    font-size: 1.1em;
+    color: #cccccc;
+    margin-bottom: 5px;
+}
+
+.friends-list {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #a8dadc; /* Teal/Cyan - Professional but friendly */
+    margin-bottom: 30px;
+    padding: 10px 5px;
+    border-bottom: 1px dashed rgba(168, 218, 220, 0.5);
+    border-top: 1px dashed rgba(168, 218, 220, 0.5);
+}
+
+.message-body p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.highlight-line {
+    font-style: italic;
+    font-weight: 600;
+    color: #ff9800; /* Orange highlight */
+    padding: 10px;
+    background-color: rgba(255, 152, 0, 0.1); /* Very light, subtle background */
+    border-radius: 5px;
+}
+
+.signature-box {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.signature-box p {
+    font-size: 1.1em;
+}
+
+.signature {
+    margin-top: 15px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #ff7f50; /* Final signature color */
+}
+
+/* Optional: Small pulse animation for visual elements */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
+}
